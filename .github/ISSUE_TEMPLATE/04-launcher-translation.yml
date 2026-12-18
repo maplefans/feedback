@@ -1,10 +1,8 @@
-name: 登录器 / 连接 / 汉化问题 (Launcher / Network / L10n)
+name: 登录器 / 连接 / 汉化问题 (Launcher / Network / Translation)
 description: 启动器打不开/更新失败、客户端闪退/掉线/延迟、简中汉化漏翻/错译/文字乱码
 title: "[启动器/网络/汉化] "
 labels:
-  - "type:bug"
-  - "module:launcher"
-  - "status:needs-triage"
+  - "Bug"
 body:
   - type: markdown
     attributes:

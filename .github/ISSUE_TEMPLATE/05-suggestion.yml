@@ -2,8 +2,7 @@ name: 玩法建议与体验优化 (Suggestion)
 description: 体验减负、便利性功能、数值节奏、活动/外观轮换、官网或启动器改进建议
 title: "[建议] "
 labels:
-  - "type:suggestion"
-  - "status:needs-triage"
+  - "建议"
 body:
   - type: markdown
     attributes:

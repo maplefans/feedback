@@ -1,11 +1,14 @@
 blank_issues_enabled: false
 contact_links:
-  - name: 官网 / 参数与图鉴（Website & Guides）
+  - name: "🚨 举报外挂 / 违规行为（私密通道，请勿公开发帖）"
+    url: https://maplefans.org/#qq
+    about: 为避免打草惊蛇或误伤他人，举报外挂/脚本/代练/违规行为请前往官方 QQ 群 857400310 私聊管理员，并附嫌疑角色名、北京时间、频道、地图与截图或录屏。
+  - name: "🔒 严重漏洞 / 日志私发 / 账号问题（QQ 群 857400310）"
+    url: https://maplefans.org/#qq
+    about: 刷物/复制等严重漏洞复现、完整日志压缩包（MapleFans-logs-*.zip）、账号密码问题或日常组队闲聊，请联系 QQ 群管理员，切勿公开提交。
+  - name: "🌐 官网 / 参数与图鉴"
     url: https://maplefans.org
     about: 查看版本参数、Boss 掉落、商店兑换、SSB/皇家轮换、职业修复进度与常见问题 FAQ。
-  - name: 更新日志（Changelog）
+  - name: "📋 更新日志"
     url: https://maplefans.org/devlog
     about: 提交前可先看看近期是否已经修复或调整过该内容。
-  - name: 日常交流 / 日志私发 / 严重漏洞私报（QQ 群 857400310）
-    url: https://maplefans.org/#qq
-    about: 账号问题、完整日志压缩包提交、刷物/复制等严重漏洞私报、日常组队闲聊，请前往官方 QQ 群联系管理员，切勿公开发帖。

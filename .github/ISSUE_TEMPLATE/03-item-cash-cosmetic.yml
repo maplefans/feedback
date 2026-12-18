@@ -2,9 +2,8 @@ name: 道具 / 商城 / 外观问题 (Item / Cash / Cosmetic)
 description: 星力/魔方/卷轴/火花、拍卖行/交易、Fans 成长礼盒、超燃/Blink 帽、商城、SSB、皇家美发美瞳、宠物或小屋异常
 title: "[道具/外观] "
 labels:
-  - "type:bug"
-  - "module:item-economy"
-  - "status:needs-triage"
+  - "Bug"
+  - "道具与外观"
 body:
   - type: markdown
     attributes:

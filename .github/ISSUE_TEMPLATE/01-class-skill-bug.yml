@@ -2,9 +2,8 @@ name: 职业 / 技能 Bug (Class / Skill)
 description: 技能释放无效果、冷却/伤害/充能异常、转职卡住、五转/六转 HEXA 或 Lethe 技能问题
 title: "[职业/技能] "
 labels:
-  - "type:bug"
-  - "module:class-skill"
-  - "status:needs-triage"
+  - "Bug"
+  - "职业技能"
 body:
   - type: markdown
     attributes:

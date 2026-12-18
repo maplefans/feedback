@@ -2,9 +2,8 @@ name: 地图 / 任务 / Boss / NPC 异常 (World / Quest / Boss)
 description: 传送门失效、卡图、任务无法接取或提交、Boss 机制/掉落/断线重连异常、NPC 对话报错
 title: "[玩法/Boss] "
 labels:
-  - "type:bug"
-  - "module:quest-map-npc"
-  - "status:needs-triage"
+  - "Bug"
+  - "任务与Boss"
 body:
   - type: markdown
     attributes:
