@@ -1,0 +1,11 @@
+blank_issues_enabled: false
+contact_links:
+  - name: 官网 / 参数与图鉴（Website & Guides）
+    url: https://maplefans.org
+    about: 查看版本参数、Boss 掉落、商店兑换、SSB/皇家轮换、职业修复进度与常见问题 FAQ。
+  - name: 更新日志（Changelog）
+    url: https://maplefans.org/devlog
+    about: 提交前可先看看近期是否已经修复或调整过该内容。
+  - name: 日常交流 / 日志私发 / 严重漏洞私报（QQ 群 857400310）
+    url: https://maplefans.org/#qq
+    about: 账号问题、完整日志压缩包提交、刷物/复制等严重漏洞私报、日常组队闲聊，请前往官方 QQ 群联系管理员，切勿公开发帖。

@@ -1,0 +1,71 @@
+name: 道具 / 商城 / 外观问题 (Item / Cash / Cosmetic)
+description: 星力/魔方/卷轴/火花、拍卖行/交易、Fans 成长礼盒、超燃/Blink 帽、商城、SSB、皇家美发美瞳、宠物或小屋异常
+title: "[道具/外观] "
+labels:
+  - "type:bug"
+  - "module:item-economy"
+  - "status:needs-triage"
+body:
+  - type: markdown
+    attributes:
+      value: |
+        遇到道具扣了没到账、外观穿戴显示异常或交易异常时，请尽量附上**截图**和**大概发生时间**，方便我们核对记录。
+        **⚠️ 如涉及刷金币/刷道具/无限领取等漏洞，请不要公开发帖，直接私聊 QQ 群 `857400310` 管理员！**
+
+  - type: dropdown
+    id: category
+    attributes:
+      label: 问题属于哪一类？
+      options:
+        - 星力强化 / 魔方 / 卷轴 / 火花
+        - 普通道具 / Fans 成长礼盒 / 超燃 1+3 / Blink 帽
+        - 交易 / 拍卖行 / 仓库 / 邮件
+        - 商城（NX / 枫点精品店 / 每周 5,000 MP）
+        - 时装外观（SSB / 时尚印章 / 皇家美发美瞳）
+        - 宠物 / 领养中心 / 宠物对话
+        - 小屋 / 家族 / 每日或每周签到 / 离线追赶
+    validations:
+      required: true
+
+  - type: input
+    id: item_name
+    attributes:
+      label: 道具 / 礼盒 / 外观 / 宠物名称
+      placeholder: 例如：某件时装、某期皇家发型、某阶段 Fans 成长礼盒
+    validations:
+      required: true
+
+  - type: input
+    id: happened_at
+    attributes:
+      label: 大概发生时间（北京时间）与频道
+      placeholder: 例如：12月18日 20:00 左右，Luna 2线
+    validations:
+      required: true
+
+  - type: textarea
+    id: detail
+    attributes:
+      label: 正常应该怎样 vs 实际发生了什么
+      placeholder: |
+        请写清操作步骤、数量或属性变化（例如：扣了多少金币/枫点、期待获得什么、实际显示或获得了什么）
+    validations:
+      required: true
+
+  - type: textarea
+    id: media
+    attributes:
+      label: 截图 / 补充说明（选填）
+      description: 建议附带道具悬停面板截图或异常提示，上传前请遮挡隐私聊天记录。
+    validations:
+      required: false
+
+  - type: checkboxes
+    id: safety_check
+    attributes:
+      label: 提交前确认
+      options:
+        - label: 我已确认内容和截图中不包含账号密码、邮箱或交易隐私信息
+          required: true
+        - label: 这不是刷物/复制/无限领取等可利用漏洞（此类问题请私聊 QQ 群管理员）
+          required: true

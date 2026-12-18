@@ -1,0 +1,90 @@
+name: 登录器 / 连接 / 汉化问题 (Launcher / Network / L10n)
+description: 启动器打不开/更新失败、客户端闪退/掉线/延迟、简中汉化漏翻/错译/文字乱码
+title: "[启动器/网络/汉化] "
+labels:
+  - "type:bug"
+  - "module:launcher"
+  - "status:needs-triage"
+body:
+  - type: markdown
+    attributes:
+      value: |
+        > **🔒 安全提醒**：请**不要**把启动器导出的完整日志压缩包（`MapleFans-logs-*.zip`）直接上传到本公开网页！如需日志排查，请仅私发 QQ 群 **`857400310`** 管理员。
+
+  - type: dropdown
+    id: category
+    attributes:
+      label: 问题属于哪一类？
+      options:
+        - 启动器无法打开 / 安装 / 自动更新失败
+        - 游戏启动报错 / 黑屏 / 闪退
+        - 连接不上 / 频繁掉线 / 明显高延迟
+        - 中文汉化漏翻 / 错译 / 方框乱码 / 文本截断
+        - 汉化开关或还原英文异常
+    validations:
+      required: true
+
+  - type: input
+    id: versions
+    attributes:
+      label: 版本信息（选填，可在启动器左下角或官网查看）
+      placeholder: 例如：启动器 v0.9.0 / 汉化 v272.4-zh-1.1.1
+    validations:
+      required: false
+
+  - type: dropdown
+    id: os_env
+    attributes:
+      label: 你的系统环境
+      options:
+        - Windows 11
+        - Windows 10
+        - macOS
+        - 其他 / 不确定
+    validations:
+      required: true
+
+  - type: input
+    id: happened_at
+    attributes:
+      label: 大概发生时间（北京时间）与网络地区（选填）
+      placeholder: 例如：12月18日 23:00，国内电信 / 海外节点（勿填具体 IP 或家庭住址）
+    validations:
+      required: false
+
+  - type: dropdown
+    id: en_compare
+    attributes:
+      label: （如为汉化/报错问题）切换回英文后还会出现吗？
+      options:
+        - 不涉及 / 没试过
+        - 英文版正常，只有汉化版异常
+        - 英文版和汉化版都有同样问题
+    validations:
+      required: false
+
+  - type: textarea
+    id: detail
+    attributes:
+      label: 报错文字或现象描述
+      placeholder: |
+        做了哪一步之后出问题？有没有弹出报错文字？
+        如果是汉化错译/漏翻，请贴出“当前显示 → 建议译文”以及出现的位置（技能/任务/UI/宠物对话）。
+    validations:
+      required: true
+
+  - type: textarea
+    id: media
+    attributes:
+      label: 打码后的截图（选填）
+      description: 截图前请遮挡你的 Windows 用户名路径（如 C:\Users\xxx）、账号名、IP 地址和邮箱。
+    validations:
+      required: false
+
+  - type: checkboxes
+    id: safety_check
+    attributes:
+      label: 提交前确认
+      options:
+        - label: 我没有上传完整日志压缩包（.zip），也已遮挡账号、邮箱、IP 与本机用户名路径
+          required: true
