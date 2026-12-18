@@ -1,4 +1,4 @@
-name: 玩法建议与体验优化 (Suggestion)
+name: 玩法建议与体验优化
 description: 体验减负、便利性功能、数值节奏、活动/外观轮换、官网或启动器改进建议
 title: "[建议] "
 labels:
@@ -7,20 +7,19 @@ body:
   - type: markdown
     attributes:
       value: |
-        我们主打 **「长期减负 · 自由交易 · 零数值付费（Zero P2W）」**。
-        提建议前可以先搜索有没有同类想法（有的话点 👍 更有分量！）。
+        我们主打 **「长期减负 · 自由交易 · 零数值付费（Zero P2W）」**。有同类建议可直接点 👍。
 
   - type: dropdown
     id: area
     attributes:
-      label: 这条建议涉及哪一块？
+      label: 涉及哪一块？
       options:
         - 升级节奏 / 燃烧 / 减负追赶
         - Boss / 魔方 / 星力 / 经济平衡
         - 职业体验 / 技能手感
         - 时装 / 皇家美发美瞳 / 宠物 / 小屋
         - 登录器 / 中文汉化
-        - 官网展示 / 图鉴 / 开发日记
+        - 官网展示 / 图鉴 / 更新日志
         - 其他
     validations:
       required: true
@@ -28,8 +27,8 @@ body:
   - type: textarea
     id: problem
     attributes:
-      label: 现在哪件事让你觉得不方便或影响体验？
-      placeholder: 例如：某个日常操作太繁琐、某类信息官网查不到、某个奖励阶段断档……
+      label: 现在哪里不方便？
+      placeholder: 例如：某个操作太繁琐、某类信息不好查……
     validations:
       required: true
 
@@ -37,14 +36,14 @@ body:
     id: proposal
     attributes:
       label: 你希望怎么改？
-      placeholder: 越具体越好，说说你理想中的效果。
+      placeholder: 简单说说理想中的效果。
     validations:
       required: true
 
   - type: textarea
     id: balance_note
     attributes:
-      label: （选填）你觉得这样改会不会影响长期平衡或破坏零 P2W 原则？
-      placeholder: 简单说说你的想法就行，没有也没关系。
+      label: 对平衡或零 P2W 原则有什么影响？（选填）
+      placeholder: 没有特别想法可以留空。
     validations:
       required: false

@@ -1,5 +1,5 @@
-name: 地图 / 任务 / Boss / NPC 异常 (World / Quest / Boss)
-description: 传送门失效、卡图、任务无法接取或提交、Boss 机制/掉落/断线重连异常、NPC 对话报错
+name: 地图 / 任务 / Boss / NPC 异常
+description: 传送门失效、卡图、任务卡住、Boss 机制/掉落/断线重连异常、NPC 对话报错
 title: "[玩法/Boss] "
 labels:
   - "Bug"
@@ -8,86 +8,58 @@ body:
   - type: markdown
     attributes:
       value: |
-        如果是单纯卡在某个地图动不了，可以先在游戏里输入 **`@stuck`** 脱困。
-        若问题反复出现，请按下面填写（**勿含账号密码或严重漏洞利用步骤**）。
+        单纯卡图可先在游戏里输入 **`@stuck`** 脱困。**勿发账号密码、外挂举报或刷掉落/刷结晶漏洞。**
 
   - type: dropdown
     id: category
     attributes:
-      label: 问题属于哪一类？
+      label: 问题分类
       options:
         - Boss 战 / 机制 / 掉落 / 扫荡 / 断线重连
-        - 任务无法接取 / 进度卡住 / 无法完成
-        - 地图卡顿 / 传送门失效 / 怪量异常
-        - NPC 对话无响应 / 功能报错
-        - 其他地图与副本问题
+        - 任务接取 / 进度 / 提交异常
+        - 地图 / 传送门 / 怪量异常
+        - NPC 对话 / 功能报错
+        - 其他
     validations:
       required: true
 
   - type: input
     id: target_name
     attributes:
-      label: 地图 / 任务 / Boss / NPC 名称（越具体越好）
-      placeholder: 例如：普通露西德 / 自由市场 NPC / 某前置任务名（中英文皆可）
+      label: 地图 / 任务 / Boss / NPC 名称
+      placeholder: 例如：普通露西德 / 自由市场 NPC / 某前置任务名（中英文都行）
+    validations:
+      required: true
+
+  - type: textarea
+    id: detail
+    attributes:
+      label: 发生了什么
+      placeholder: |
+        简短说清：怎么进去/接的 → 到哪一步出问题 → 本来应该怎样 vs 实际怎样。
     validations:
       required: true
 
   - type: input
-    id: happened_at
+    id: context
     attributes:
-      label: 大概发生时间（北京时间）与频道
-      placeholder: 例如：12月18日 22:10 左右，Luna 3线（周末狂热频道）
+      label: 时间 / 频道 / 单人或组队 / 频率（选填）
+      placeholder: 例如：12/18 22:10，Luna 2线，2人组队，必现
     validations:
-      required: true
-
-  - type: dropdown
-    id: party_mode
-    attributes:
-      label: 当时是单人还是组队？
-      options:
-        - 单人
-        - 组队（请在下文备注大致人数）
-        - 不涉及
-    validations:
-      required: true
-
-  - type: dropdown
-    id: frequency
-    attributes:
-      label: 出现频率
-      options:
-        - 每次都会出现（必现）
-        - 经常出现
-        - 偶尔出现
-        - 只遇到过一次
-    validations:
-      required: true
-
-  - type: textarea
-    id: steps
-    attributes:
-      label: 发生了什么（步骤与实际现象）
-      placeholder: |
-        1. 怎么进去 / 从哪接的任务
-        2. 做到哪一步出现异常
-        3. 正常应该怎样，实际发生了什么
-    validations:
-      required: true
+      required: false
 
   - type: textarea
     id: media
     attributes:
-      label: 截图 / 视频 / 补充说明（选填）
-      description: Boss 战或报错提示的截图非常有帮助，上传前请注意打码敏感信息。
+      label: 截图或短视频（选填）
+      description: Boss 战或报错提示截图很有帮助；上传前请遮挡隐私信息。
     validations:
       required: false
 
   - type: checkboxes
     id: safety_check
     attributes:
-      label: 提交前确认
+      label: 确认
       options:
-        - label: 我已确认内容和截图中不包含账号密码、邮箱或完整日志压缩包
-          required: true
-        - label: 这不是刷结晶/刷掉落等可利用漏洞（此类问题请私聊 QQ 群管理员）
+        - label: 不含账号密码、完整日志压缩包、外挂举报或可利用刷物漏洞（此类请私聊 QQ 群管理员）
           required: true

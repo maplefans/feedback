@@ -1,5 +1,5 @@
-name: 职业 / 技能 Bug (Class / Skill)
-description: 技能释放无效果、冷却/伤害/充能异常、转职卡住、五转/六转 HEXA 或 Lethe 技能问题
+name: 职业 / 技能 Bug
+description: 技能无效果、冷却/伤害/充能异常、转职卡住、五转/六转 HEXA 或 Lethe 技能问题
 title: "[职业/技能] "
 labels:
   - "Bug"
@@ -8,80 +8,45 @@ body:
   - type: markdown
     attributes:
       value: |
-        感谢反馈！提交前请先搜索是否已有相同问题（如有可直接点 👍）。
-        **请勿填写账号密码、邮箱或个人隐私信息。**
+        先搜一下有没有相同问题（有就直接点 👍）。**勿发账号密码、邮箱或可利用的恶性漏洞。**
 
   - type: input
-    id: class_name
+    id: class_skill
     attributes:
-      label: 职业名称（可附转职阶段）
-      placeholder: 例如：Lethe 4转 / 英雄 6转 / 冰雷 5转
+      label: 职业与技能名
+      placeholder: 例如：Lethe 4转 — 某某技能（中英文都行）
+    validations:
+      required: true
+
+  - type: textarea
+    id: detail
+    attributes:
+      label: 发生了什么 / 怎么触发
+      placeholder: |
+        简短说清：做了什么操作 → 本来应该怎样 → 实际发生了什么（掉线/无伤害/卡住等）。
     validations:
       required: true
 
   - type: input
-    id: skill_name
+    id: context
     attributes:
-      label: 涉及的技能名称（如有）
-      placeholder: 例如：Sol Janus / 某五转核心技能（中英文都可以）
+      label: 时间 / 频道 / 出现频率（选填）
+      placeholder: 例如：12/18 21:30，Luna 1线，每次必现 / 偶尔出现
     validations:
       required: false
-
-  - type: input
-    id: happened_at
-    attributes:
-      label: 大概发生时间（北京时间）与频道
-      placeholder: 例如：12月18日 21:30 左右，Luna 1线
-    validations:
-      required: true
-
-  - type: dropdown
-    id: frequency
-    attributes:
-      label: 出现频率
-      options:
-        - 每次都会出现（必现）
-        - 经常出现
-        - 偶尔出现
-        - 只遇到过一次
-    validations:
-      required: true
-
-  - type: textarea
-    id: steps
-    attributes:
-      label: 怎么操作会触发（复现步骤）
-      placeholder: |
-        1. 先做什么（例如开什么 Buff、在哪个地图/Boss）
-        2. 接着按什么技能
-        3. 之后发生了什么
-    validations:
-      required: true
-
-  - type: textarea
-    id: expected_vs_actual
-    attributes:
-      label: 正常应该怎样 vs 实际发生了什么
-      placeholder: |
-        【正常应该】：...
-        【实际情况】：...（如果掉线、提示报错或没有伤害，请写出来）
-    validations:
-      required: true
 
   - type: textarea
     id: media
     attributes:
-      label: 截图 / 视频 / 补充说明（选填）
-      description: 可直接把截图拖进输入框；上传前请遮挡个人电脑路径、隐私聊天等敏感信息。
+      label: 截图或短视频（选填）
+      description: 直接拖进输入框即可；上传前请遮挡隐私信息。
     validations:
       required: false
 
   - type: checkboxes
     id: safety_check
     attributes:
-      label: 提交前确认
+      label: 确认
       options:
-        - label: 我已确认内容和截图中不包含账号密码、邮箱或完整日志压缩包
-          required: true
-        - label: 这不是可被恶意利用的刷物/无限伤害/复制漏洞（此类问题请私聊 QQ 群管理员）
+        - label: 不含账号密码、完整日志压缩包、外挂举报或可利用刷物漏洞（此类请私聊 QQ 群管理员）
           required: true
